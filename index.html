@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NJ DOS Talent Recruitment — Demo Script</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+    <div class="brand">
+        <span class="dot"></span>
+        <h1>NJ DOS Talent Recruitment — Demo Script</h1>
+    </div>
+    <div class="clock">
+        <div class="clock-time" id="clockTime">20:00</div>
+        <div class="clock-controls">
+            <button id="btnStart" class="btn primary">Start</button>
+            <button id="btnPause" class="btn">Pause</button>
+            <button id="btnReset" class="btn ghost">Reset</button>
+        </div>
+        <div class="clock-progress"><div class="clock-fill" id="clockFill"></div></div>
+    </div>
+</header>
+
+<nav class="stopnav" id="stopNav"></nav>
+
+<main class="stops" id="stops">
+
+    <!-- ============ STOP 0 — Cold-open ============ -->
+    <section class="stop" id="stop-0" data-duration="45">
+        <header class="stop-head">
+            <div class="stop-number">0</div>
+            <div class="stop-meta">
+                <h2>Cold-open — Hiring inside NJ state government today</h2>
+                <div class="stop-time"><span>45s</span> · cumulative <strong>0:45</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-0">Mark done</button>
+        </header>
+
+        <div class="say">
+            <p>"So before I click anything, I want to sort of set the stage. Because the story we're about to walk through — it's really the same story every state HR team lives through every single week."</p>
+            <p>"A citizen sees a role at NJ DOS. Maybe on the state careers site, maybe a LinkedIn post. They apply. And then… that application kind of disappears into a black box. It hits a shared inbox, maybe a spreadsheet, maybe five different systems depending on who's touching it. The recruiter has to piece together who this person is, whether they qualify, where they are in the process — and honestly, most of that work is just moving information around."</p>
+            <p>"What I want to show you today is a version of that same journey — from the moment a candidate hits the careers site all the way through their first day as an employee — where <strong>every single one of those handoffs is instrumented, and AI is doing the busywork so the recruiter can actually focus on the human</strong>."</p>
+        </div>
+
+        <div class="say handoff">
+            <p>"I'll be playing two roles today. First a citizen looking for work with the state — that's Paul Marshall, our candidate. Then I'll flip over and be the NJ DOS recruiter working Paul's application. Does that sound okay? Then let's jump in."</p>
+        </div>
+
+        <div class="transition">
+            <span class="t-tag">→</span> "So let's start where every one of these journeys starts — the public careers portal."
+        </div>
+    </section>
+
+    <!-- ============ STOP 1 — Careers Portal ============ -->
+    <section class="stop" id="stop-1" data-duration="75">
+        <header class="stop-head">
+            <div class="stop-number">1</div>
+            <div class="stop-meta">
+                <h2>NJ DOS Careers Portal — Find a job</h2>
+                <div class="stop-time"><span>1:15</span> · cumulative <strong>2:00</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-1">Mark done</button>
+        </header>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Open the NJ DOS Careers Portal in a fresh browser tab (Experience Cloud site, logged out).</p>
+        </div>
+
+        <div class="say">
+            <p>"So this is the NJ DOS careers site — public, no login required. This is Paul's first touchpoint with the state as an employer. And the thing I want you to notice is that this isn't a separate CMS bolted on the side — it's actually running on the same platform as everything else we're going to see today. Same data model, same records, same security. Just a different face for a different audience."</p>
+            <p>"For the citizen, it just needs to feel like a modern careers site. Search by keyword, filter by department or role type, see open roles."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Show the search bar, filter chips (Department, Role Type, Location). Scroll the list of open roles.</p>
+        </div>
+
+        <div class="say">
+            <p>"And these open roles aren't hand-published — every one of these is a live record inside the system. When the recruiter closes a position, it drops off this page automatically. When a new one is approved, it shows up. So there's no marketing team keeping this in sync, no stale postings floating around after the role's been filled. <strong>The careers site is just a window into the same system HR is already working in.</strong>"</p>
+            <p>"Alright — Paul's looking for a Senior Software Engineer role. Let me search for that."</p>
+        </div>
+
+        <div class="do critical">
+            <span class="do-tag">DO ✱</span>
+            <p>Type "Senior Software Engineer" in search. Click the top matching job posting.</p>
+        </div>
+
+        <div class="transition">
+            <span class="t-tag">→</span> "This takes us to the job detail page — kind of the equivalent of a product page in a retail store, except the product is a state job."
+        </div>
+    </section>
+
+    <!-- ============ STOP 2 — Job Detail ============ -->
+    <section class="stop" id="stop-2" data-duration="60">
+        <header class="stop-head">
+            <div class="stop-number">2</div>
+            <div class="stop-meta">
+                <h2>Job Detail Page — Apply</h2>
+                <div class="stop-time"><span>1:00</span> · cumulative <strong>3:00</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-2">Mark done</button>
+        </header>
+
+        <div class="say">
+            <p>"So here's the job detail page. Description, responsibilities, required qualifications, salary band, department, hiring manager. Standard stuff — but notice, every one of those fields is a piece of data the recruiter's team owns on the back end. Meaning: when qualifications change or the salary band gets bumped, they update it once, and the public page updates."</p>
+            <p>"And if you scroll down, you'll see 'Related Roles' — this is a small thing, but it's actually the platform quietly doing candidate matching. If Paul was interested in this one and it wasn't quite the right fit, the system suggests two or three other open roles based on skill overlap. It's a tiny AI touch, but it kind of doubles our chances of not losing a good candidate."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Scroll down to show responsibilities + related roles. Then scroll back up to the "Apply" button.</p>
+        </div>
+
+        <div class="say">
+            <p>"Paul's decided. He wants this one. He hits Apply."</p>
+        </div>
+
+        <div class="do critical">
+            <span class="do-tag">DO ✱</span>
+            <p>Click <code>Apply</code>.</p>
+        </div>
+    </section>
+
+    <!-- ============ STOP 3 — Candidate Application ============ -->
+    <section class="stop" id="stop-3" data-duration="90">
+        <header class="stop-head">
+            <div class="stop-number">3</div>
+            <div class="stop-meta">
+                <h2>Candidate Application — Submit resume</h2>
+                <div class="stop-time"><span>1:30</span> · cumulative <strong>4:30</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-3">Mark done</button>
+        </header>
+
+        <div class="say">
+            <p>"Okay, so this is Paul's application form. Really lightweight on purpose — because every extra field on a public application form is a citizen who abandons and doesn't apply. So we ask for the minimum: name, contact info, resume upload, and a couple of qualifying questions."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Fill: First Name = <code>Paul</code>, Last Name = <code>Marshall</code>, Email = <code>paul.marshall@example.com</code>, Phone.</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Click <code>Upload Resume</code> → attach the pre-staged Paul Marshall resume PDF.</p>
+        </div>
+
+        <div class="say">
+            <p>"And here's the piece that's easy to overlook but really matters — the moment Paul uploads his resume, AI is already parsing it. Names, work history, skills, education, certifications. The recruiter is not going to have to re-type any of that. It's structured data by the time it lands in their queue."</p>
+        </div>
+
+        <div class="do critical">
+            <span class="do-tag">DO ✱</span>
+            <p>Click <code>Submit Application</code>. Show the "Thanks for applying, Paul" confirmation screen.</p>
+        </div>
+
+        <div class="say">
+            <p>"That's it from Paul's side. From here on out, everything I show you is what happens inside NJ DOS. So let me flip roles — I'm going to close the citizen tab, and jump over into the recruiter workspace as if it's my Monday morning. <strong>Same platform, different face.</strong>"</p>
+        </div>
+
+        <div class="transition">
+            <span class="t-tag">→</span> "So I'm going to switch into the app the recruiter lives in every day."
+        </div>
+    </section>
+
+    <!-- ============ STOP 4 — Recruiter Workspace ============ -->
+    <section class="stop" id="stop-4" data-duration="105">
+        <header class="stop-head">
+            <div class="stop-number">4</div>
+            <div class="stop-meta">
+                <h2>Recruiter Workspace — Applications queue</h2>
+                <div class="stop-time"><span>1:45</span> · cumulative <strong>6:15</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-4">Mark done</button>
+        </header>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>App Launcher → <code>Recruitment</code> app. Land on the Recruiter home / applications queue.</p>
+        </div>
+
+        <div class="say">
+            <p>"So this is my workspace now. I'm the recruiter at NJ DOS. What you're looking at is essentially my Monday morning — a queue of applications that have come in, grouped by role, sorted by qualification score."</p>
+            <p>"Apps in this platform are just a way of sort of packaging up the data and workflows for a particular role. So a recruiter's app looks nothing like a hiring manager's app, which looks nothing like an HR administrator's app. Same underlying records — very different lens."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Hover the queue. Point at the "New" chip on Paul's row, and the qualification score badge if visible.</p>
+        </div>
+
+        <div class="say">
+            <p>"And notice, on this queue, every candidate already has a qualification score attached — that's AI having pre-read every resume against the job requisition before I even show up. So instead of me starting my day skimming forty resumes and figuring out who's worth a second look, the system's already surfaced the top ten. My time goes to Paul and the nine others who look like real fits — not to sorting."</p>
+            <p>"Paul's the top of my queue this morning. Let me open him up."</p>
+        </div>
+
+        <div class="do critical">
+            <span class="do-tag">DO ✱</span>
+            <p>Click Paul Marshall's row → opens the candidate record page.</p>
+        </div>
+    </section>
+
+    <!-- ============ STOP 5 — Candidate Record + AI ============ -->
+    <section class="stop" id="stop-5" data-duration="150">
+        <header class="stop-head">
+            <div class="stop-number">5</div>
+            <div class="stop-meta">
+                <h2>Candidate Record — AI summary + qualification match</h2>
+                <div class="stop-time"><span>2:30</span> · cumulative <strong>8:45</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-5">Mark done</button>
+        </header>
+
+        <div class="say">
+            <p>"Okay, so this is Paul's candidate record. And what I want you to notice first is — I haven't clicked anything yet, and I already know almost everything I need to know."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Point at the AI Insights tab / panel showing the candidate summary.</p>
+        </div>
+
+        <div class="say">
+            <p>"Right here in the AI Insights panel — this is a summary the system wrote the moment Paul's resume was parsed. It says something like: 'Paul Marshall — 8 years software engineering, previously at [prior employer], strong background in cloud infrastructure and Python. Matches 7 of 8 required qualifications for this role. Missing: state-level security clearance, but eligible to obtain.'"</p>
+            <p>"So kind of stepping back — this is the moment the recruiter's job changes. Because normally, this summary is 15 minutes of them reading a PDF and scribbling notes. Now they open the record and they've got it in three seconds. And every field in that summary is grounded in real data pulled from the resume itself — it's not making things up."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Open Agentforce copilot from the utility bar.</p>
+        </div>
+
+        <div class="say">
+            <p>"But summaries are just the start. Now I want to actually ask the AI a question. Because the real value isn't the summary — it's that I can have a conversation with the AI about this candidate, grounded in their record."</p>
+        </div>
+
+        <div class="prompt-block">
+            <div class="prompt-header">
+                <span class="prompt-label">Agentforce prompt — Qualification match</span>
+                <button class="btn copy-btn" data-copy="p-qualmatch">Copy</button>
+            </div>
+            <pre id="p-qualmatch">Compare Paul Marshall's resume to the required qualifications for this Senior Software Engineer role. For each requirement, tell me whether he meets it, and cite the specific line from his resume that supports it.</pre>
+            <p class="prompt-hint">Expected: a per-qualification breakdown — met / not met / partial — each with a citation like "based on 'Led migration to AWS across three teams' from 2022-2024."</p>
+        </div>
+
+        <div class="say">
+            <p>"So notice what just happened. The AI didn't just say 'yes he's qualified' — it went requirement by requirement and cited the source. Which is really the difference between AI as a magic 8-ball and AI as a teammate — <strong>the recruiter can see the receipts</strong>. If they want to challenge a match, they can. If they want to lean into one, they can. It's decision support, not decision replacement."</p>
+            <p>"Does that make sense? Good. Now I'm satisfied Paul's a fit — let me move him forward."</p>
+        </div>
+    </section>
+
+    <!-- ============ STOP 6 — Pipeline ============ -->
+    <section class="stop" id="stop-6" data-duration="105">
+        <header class="stop-head">
+            <div class="stop-number">6</div>
+            <div class="stop-meta">
+                <h2>Candidate Pipeline — Move through stages</h2>
+                <div class="stop-time"><span>1:45</span> · cumulative <strong>10:30</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-6">Mark done</button>
+        </header>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Point at the pipeline bar at the top of the record: Submitted → In Review → Interview → Offer → Offer Accepted → Hired.</p>
+        </div>
+
+        <div class="say">
+            <p>"So this bar at the top — this is the hiring pipeline for NJ DOS. Every candidate moves through these same stages: Submitted, In Review, Interview, Offer, Offer Accepted, and finally Hired."</p>
+            <p>"The reason this matters isn't the bar itself — it's what it enables. Because every time a candidate moves a stage, the system knows. Which means we can automate the busywork that used to hang off each transition. Move to Interview? Interview scheduling kicks in. Move to Offer? Legal review gets notified. Move to Offer Accepted? IT gets pinged to prep the laptop."</p>
+        </div>
+
+        <div class="do critical">
+            <span class="do-tag">DO ✱</span>
+            <p>Click <code>In Review</code> → then <code>Mark as Current Stage</code>. Save.</p>
+        </div>
+
+        <div class="say">
+            <p>"So I've just moved Paul to In Review. Behind the scenes, the hiring manager for this role got an email that says 'you've got a candidate to review — here's the AI summary, here's the resume, here's the qualification match.' The hiring manager doesn't have to log in and go hunting for it. It comes to them."</p>
+            <p>"Let's say the hiring manager loves Paul. Let me push him to Interview."</p>
+        </div>
+
+        <div class="do critical">
+            <span class="do-tag">DO ✱</span>
+            <p>Advance stage to <code>Interview</code>. Save.</p>
+        </div>
+
+        <div class="transition">
+            <span class="t-tag">→</span> "And this transition is really the setup for our next stop — the interview evaluation."
+        </div>
+    </section>
+
+    <!-- ============ STOP 7 — Interview Evaluation ============ -->
+    <section class="stop" id="stop-7" data-duration="105">
+        <header class="stop-head">
+            <div class="stop-number">7</div>
+            <div class="stop-meta">
+                <h2>Interview Evaluation — Feedback captured</h2>
+                <div class="stop-time"><span>1:45</span> · cumulative <strong>12:15</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-7">Mark done</button>
+        </header>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Navigate to the Application Review / Evaluation tab on Paul's record.</p>
+        </div>
+
+        <div class="say">
+            <p>"Okay, so imagine we're now a week later. Paul's had his interview panel — three interviewers, each of them submitted their feedback through this evaluation form. What you're looking at is the aggregated view."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Show the evaluation entries — scores per interviewer, per competency (technical, communication, culture fit).</p>
+        </div>
+
+        <div class="say">
+            <p>"Each interviewer scored Paul across the competencies we care about — technical depth, communication, and mission alignment. And the reason we structure it this way and don't just take free-text feedback is bias. When three interviewers write essays, we get three different vocabularies and it's really hard to compare across candidates. When they score against the same rubric — we can. And more importantly, we can audit it later if a hiring decision gets questioned."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Open Agentforce copilot.</p>
+        </div>
+
+        <div class="prompt-block">
+            <div class="prompt-header">
+                <span class="prompt-label">Agentforce prompt — Interview synthesis</span>
+                <button class="btn copy-btn" data-copy="p-intsynth">Copy</button>
+            </div>
+            <pre id="p-intsynth">Summarize the interview feedback for Paul Marshall across all three interviewers. Highlight areas of consensus, any concerns raised by more than one interviewer, and give me a hiring recommendation with reasoning.</pre>
+            <p class="prompt-hint">Expected: a paragraph with consensus themes (e.g., "all three highlighted his AWS depth"), any dissent, and a recommendation like "Recommend Hire — strong technical fit; monitor onboarding for the security-clearance gap."</p>
+        </div>
+
+        <div class="say">
+            <p>"So again — AI as teammate. It's synthesizing the panel's feedback, flagging where they agree, flagging where they don't. The recruiter and the hiring manager both see the same synthesis. Which means the conversation about whether to move forward is grounded in the same picture. <strong>That's not just efficiency — that's fairness</strong>."</p>
+            <p>"Alright, panel's a strong yes. Let me push Paul to Offer."</p>
+        </div>
+    </section>
+
+    <!-- ============ STOP 8 — Offer Generation ============ -->
+    <section class="stop" id="stop-8" data-duration="150">
+        <header class="stop-head">
+            <div class="stop-number">8</div>
+            <div class="stop-meta">
+                <h2>Offer Generation — Create &amp; send offer</h2>
+                <div class="stop-time"><span>2:30</span> · cumulative <strong>14:45</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-8">Mark done</button>
+        </header>
+
+        <div class="do critical">
+            <span class="do-tag">DO ✱</span>
+            <p>Advance stage to <code>Offer</code>. Save. The Offer Letter Generator component appears on the record page.</p>
+        </div>
+
+        <div class="say">
+            <p>"Okay, so watch what just happened. The moment I moved Paul to Offer, this component appeared — the Offer Letter Generator. It wasn't there before, because it wasn't relevant before. The record page is dynamic — it shows the recruiter what they need at the stage they're in, and hides what they don't."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Point at the Offer Letter Generator card. Show the pre-filled fields: candidate name, job title, start date, salary, hiring manager.</p>
+        </div>
+
+        <div class="say">
+            <p>"And notice — every field is already filled in. Paul's name, the job title, a suggested start date two weeks out, the salary band mid-point, the hiring manager. The recruiter isn't typing any of that. They're reviewing it and maybe tweaking one or two numbers. That's it."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Adjust salary or start date if you want to show it's editable. Then click <code>Generate Offer Letter</code>.</p>
+        </div>
+
+        <div class="say">
+            <p>"And when I click Generate, the system produces a proper PDF offer letter — NJ DOS branded, all the legal boilerplate baked in, salary and start date rendered correctly. It saves as a File on Paul's record, so it's version-controlled and searchable. And I've got a Preview button, a Download button, and a Send Email button."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Click <code>Preview</code> → show the rendered PDF opening in the file preview.</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Close preview. Click <code>Send via Email</code> → confirm the pre-filled email dialog → click Send.</p>
+        </div>
+
+        <div class="say">
+            <p>"That email just went to Paul with the offer PDF attached. And this whole flow — generate, preview, send — that used to be Word docs, mail merges, HR sending it through their outlook, waiting for someone to remember to CC the recruiter. Now it's <strong>one click, tracked, on the record</strong>. If Paul comes back in six months and asks 'what did I sign?' — we know. It's right here."</p>
+            <p>"Let's assume Paul just called back — he's in. He accepted."</p>
+        </div>
+
+        <div class="do critical">
+            <span class="do-tag">DO ✱</span>
+            <p>Advance stage to <code>Offer Accepted</code>. Save.</p>
+        </div>
+
+        <div class="transition">
+            <span class="t-tag">→</span> "And here's where I think the story gets really interesting — because this is where hiring ends and onboarding begins, and traditionally these are two completely different systems, two different teams, two different sets of records. Watch what happens here."
+        </div>
+    </section>
+
+    <!-- ============ STOP 9 — Convert to Employee (HERO) ============ -->
+    <section class="stop hero" id="stop-9" data-duration="195">
+        <header class="stop-head">
+            <div class="stop-number">9</div>
+            <div class="stop-meta">
+                <h2>Convert Candidate to Employee</h2>
+                <div class="stop-time"><span>3:15</span> · cumulative <strong>18:00</strong> · <span class="hero-tag">HERO MOMENT</span></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-9">Mark done</button>
+        </header>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>On the ApplicationForm record, point at the new "Convert Applicant to Employee" tile that just appeared. Show the "Offer Accepted" badge.</p>
+        </div>
+
+        <div class="say">
+            <p>"So here's the moment. Paul accepted the offer, and this tile — Convert Applicant to Employee — just showed up. Same pattern as the offer letter — it only appears at the stage it's relevant. And what it's about to do is bridge a gap that in most state HR systems is a chasm."</p>
+            <p>"Because in most orgs, when a candidate accepts, someone from HR opens a spreadsheet. They copy Paul's name, his email, his start date, his job title. They open the HR system. They paste. They click through some wizard. They create tasks in a project tool for IT, for facilities, for legal, for training. And every one of those steps is a chance to drop something. And then somebody has to check that all of it happened."</p>
+        </div>
+
+        <div class="do critical">
+            <span class="do-tag">DO ✱</span>
+            <p>Click <code>Start Conversion</code>. The stepper expands inline.</p>
+        </div>
+
+        <div class="say">
+            <p>"Watch this. Step one — Confirm Employee Details. Every field is already filled in from Paul's application. His name, his email, his job title, his start date. Employment type, permanent, full-time. I'm not typing anything. I'm just confirming."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Review Step 1 fields. Click <code>Next</code>.</p>
+        </div>
+
+        <div class="say">
+            <p>"Step two — Onboarding Playbook. This is a really important idea. Because onboarding an engineer looks nothing like onboarding a salesperson looks nothing like onboarding a policy analyst. So instead of one generic checklist, we've got role-based playbooks. Engineering — 9 tasks. Sales / GTM — 9 tasks. Standard — 7 tasks."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Click the Engineering card. Show the live task preview list update.</p>
+        </div>
+
+        <div class="say">
+            <p>"So Paul's engineering. That means his onboarding checklist includes the universal stuff — I-9, benefits, laptop pickup, security training, first 1:1 with his manager — plus the engineering-specific tasks — set up dev environment, ship your first pull request. Every task is dated relative to his start date. Some fall before he starts, like I-9 and benefits enrollment. Some the day he starts, like laptop. Some in the first week."</p>
+            <p>"Does that make sense? Click Next."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Click <code>Review</code>. Show the review pane summarizing everything.</p>
+        </div>
+
+        <div class="say">
+            <p>"Step three — Review and Convert. Everything about to happen, in one place. Then I click one button."</p>
+        </div>
+
+        <div class="do critical">
+            <span class="do-tag">DO ✱</span>
+            <p>Click <code>Convert &amp; Create Tasks</code>. Let the progress animation play — "Creating Employee record…" then "Building onboarding checklist…" — landing on the green success callout.</p>
+        </div>
+
+        <div class="say">
+            <p>"And there it is. In one click, the system just did what used to take a full afternoon of coordination. It created Paul's Employee record — that's a brand new record in a completely different object, but linked back to his application, so we've got continuity. It generated all nine onboarding tasks, dated correctly, assigned correctly. And it's telling me exactly what it did — every step, itemized, with the record IDs."</p>
+            <p>"This is the payoff. <strong>The gap between 'candidate' and 'employee' just closed to zero.</strong> No re-typing, no dropped tasks, no wondering whether IT got the ticket. It's a single continuous story about Paul, from the moment he clicked Apply on the careers site to the moment he becomes an employee with a laptop waiting for him on day one."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Click <code>Open Employee Record</code> to navigate to the newly-created Employee2 record for Paul.</p>
+        </div>
+
+        <div class="say">
+            <p>"And now we're on Paul's Employee record. Fresh. All his linkages back to the original application are here. His onboarding tasks are all here. And this is where his story as an NJ DOS employee begins."</p>
+        </div>
+    </section>
+
+    <!-- ============ STOP 10 — Onboarding Portal ============ -->
+    <section class="stop" id="stop-10" data-duration="90">
+        <header class="stop-head">
+            <div class="stop-number">10</div>
+            <div class="stop-meta">
+                <h2>Onboarding Portal — Preview (Act 2)</h2>
+                <div class="stop-time"><span>1:30</span> · cumulative <strong>19:30</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-10">Mark done</button>
+        </header>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Switch to a second browser window/tab pre-logged-in as Paul in the Employee Onboarding Portal (separate Experience Cloud site).</p>
+        </div>
+
+        <div class="say">
+            <p>"So I want to close the loop with a quick preview. This is Paul's view — same platform, again, but now he's logged in as an employee, not as a candidate. And what he sees is his onboarding portal."</p>
+        </div>
+
+        <div class="do">
+            <span class="do-tag">DO</span>
+            <p>Show the portal home: welcome message with Paul's name, task list (matching the 9 tasks we just generated), progress bar.</p>
+        </div>
+
+        <div class="say">
+            <p>"His nine tasks are here. In the order they need to happen. With help text on each one so he's not left guessing. And every time he completes one, the recruiter and his manager see the progress update in real time — because remember, this is all the same data. Paul checks off 'complete I-9,' and back in the recruiter workspace, Paul's onboarding progress ticks up."</p>
+            <p>"And that's what closes the loop. <strong>The same continuous thread of data that started when Paul searched for a job on the careers site is now the thread that carries him into his first day as an employee.</strong> No handoff gaps. No systems to bridge. Just one story, told well."</p>
+        </div>
+
+        <div class="transition">
+            <span class="t-tag">→</span> "Let me pull back and tie this to what it means for NJ DOS specifically."
+        </div>
+    </section>
+
+    <!-- ============ CLOSE ============ -->
+    <section class="stop" id="stop-close" data-duration="30">
+        <header class="stop-head">
+            <div class="stop-number">✓</div>
+            <div class="stop-meta">
+                <h2>Close — Tie back to NJ DOS mission</h2>
+                <div class="stop-time"><span>30s</span> · cumulative <strong>20:00</strong></div>
+            </div>
+            <button class="btn done-btn" data-target="stop-close">Mark done</button>
+        </header>
+
+        <div class="say">
+            <p>"So kind of stepping back — what we walked through in twenty minutes is the entire arc of a hire. Public discovery. Application. Recruiter review with AI as a teammate. Interview synthesis. Offer generation. Conversion to employee. Onboarding start. Ten distinct moments, one continuous record of Paul."</p>
+            <p>"For NJ DOS specifically, what this unlocks is really two things. First — the citizen-facing experience of getting hired by the state stops feeling like a black box. Second — every recruiter on your team gets that fifteen-minutes-per-resume back, and gets to spend it on the human work: coaching hiring managers, sourcing hard-to-fill roles, closing offers. The busywork gets automated. The judgment work gets amplified."</p>
+            <p>"<strong>That's not just a hiring system. That's a workforce platform for state government.</strong> Happy to go deeper on any of the pieces you want to look at again — where do you want to spend the next few minutes?"</p>
+        </div>
+    </section>
+
+</main>
+
+<aside class="sidebar">
+
+    <section class="side-block">
+        <h3>Cast</h3>
+        <ul class="hero-list">
+            <li><strong>SE plays:</strong> both the citizen (Paul, briefly, for stops 1–3) and the NJ DOS recruiter (stops 4–9). One presenter, two voices — flag the switch verbally.</li>
+            <li><strong>Paul Marshall:</strong> the candidate, Person Account in the org, applying for Senior Software Engineer.</li>
+            <li><strong>Agentforce:</strong> the AI teammate — surfaces resume parsing, qualification match, interview synthesis, and offer drafting.</li>
+        </ul>
+    </section>
+
+    <section class="side-block">
+        <h3>Pre-demo checklist</h3>
+        <ul class="checklist">
+            <li><label><input type="checkbox"> AF-00000012 (Paul Marshall's application) reset to <b>Submitted</b> stage</label></li>
+            <li><label><input type="checkbox"> Paul Marshall Person Account exists, resume file attached</label></li>
+            <li><label><input type="checkbox"> No prior Employee2 record for Paul (delete if re-running)</label></li>
+            <li><label><input type="checkbox"> No prior onboarding tasks on Paul's employee record</label></li>
+            <li><label><input type="checkbox"> No prior offer letter PDF on the ApplicationForm (delete to re-demo cleanly)</label></li>
+            <li><label><input type="checkbox"> NJ DOS Careers Portal loaded in a logged-out tab</label></li>
+            <li><label><input type="checkbox"> Employee Onboarding Portal loaded in a second tab, logged in as Paul</label></li>
+            <li><label><input type="checkbox"> Agentforce copilot pinned to utility bar and responding</label></li>
+            <li><label><input type="checkbox"> Both prompts pre-tested (qualification match + interview synthesis) — outputs sensible</label></li>
+            <li><label><input type="checkbox"> Screen-share zoom set correctly for stop 8 (offer PDF preview readable)</label></li>
+        </ul>
+    </section>
+
+    <section class="side-block">
+        <h3>Hero proof points</h3>
+        <ul class="hero-list">
+            <li><strong>One click closes the candidate→employee gap</strong> — the moment nobody has to re-type Paul's info into a second system.</li>
+            <li><strong>AI as teammate, not replacement</strong> — every AI output cites its source; recruiter can challenge or lean in.</li>
+            <li><strong>One continuous record</strong> — Paul's story from careers-site click to first onboarding task lives on the same platform, same data model.</li>
+        </ul>
+    </section>
+
+    <section class="side-block">
+        <h3>Cut list (if running long)</h3>
+        <ul class="cut-list">
+            <li>Stop 2 job detail page — collapse into a single mention while transitioning from stop 1 to stop 3.</li>
+            <li>Stop 7 interview synthesis prompt — keep the evaluation view, skip the Agentforce prompt if pressed for time.</li>
+            <li>Stop 10 onboarding portal preview — verbally describe it instead of switching browsers if you're over 18:00.</li>
+            <li>Reduce time on the offer PDF preview (stop 8) — 10 seconds of "look at this" is enough.</li>
+        </ul>
+    </section>
+
+    <section class="side-block">
+        <h3>Backup prompts</h3>
+        <div class="prompt-block small">
+            <div class="prompt-header">
+                <span class="prompt-label">Backup — Resume risks</span>
+                <button class="btn copy-btn" data-copy="p-risks">Copy</button>
+            </div>
+            <pre id="p-risks">What are the top three risks or gaps I should probe on in an interview with Paul Marshall for this Senior Software Engineer role?</pre>
+            <p class="prompt-hint">Use if the qualification-match prompt has already been shown in a prior demo to this audience.</p>
+        </div>
+        <div class="prompt-block small">
+            <div class="prompt-header">
+                <span class="prompt-label">Backup — Similar candidates</span>
+                <button class="btn copy-btn" data-copy="p-similar">Copy</button>
+            </div>
+            <pre id="p-similar">Are there any other open roles at NJ DOS where Paul Marshall would be a strong fit if this one doesn't work out?</pre>
+            <p class="prompt-hint">Nice pivot if the audience asks about candidate retention / not-losing-good-people.</p>
+        </div>
+    </section>
+
+    <section class="side-block">
+        <h3>Handoff cues</h3>
+        <ul class="hero-list">
+            <li><strong>Stop 3 → 4:</strong> "Now let me flip roles — I'm the recruiter now." Verbally close the citizen browser tab.</li>
+            <li><strong>Stop 9 → 10:</strong> "Let me switch to Paul's view as a fresh employee." Second browser window.</li>
+        </ul>
+    </section>
+
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
