@@ -233,6 +233,23 @@ body {
     background: rgba(255,184,77,0.08);
     border-left-color: var(--hero);
 }
+.say.callback {
+    background: rgba(0,43,92,0.10);
+    border-left-color: #c9b37a;
+    border-left-width: 4px;
+    position: relative;
+    padding-left: 20px;
+}
+.say.callback::before {
+    content: 'CUSTOMER CALLBACK';
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: #c9b37a;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
 .say ul { margin: 6px 0 0 0; padding-left: 22px; }
 .say ul li { margin-bottom: 4px; }
 
